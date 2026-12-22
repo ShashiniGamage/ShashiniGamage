@@ -99,6 +99,113 @@ Here are some ideas to get you started:
 
 
 
+
+
+
+\<div align="center">
+
+# 👋 Hello, I'm Shashini Gamage
+
+### 💻 Aspiring QA Engineer | HNDIT Undergraduate
+
+*Passionate about Software Quality Assurance, Software Testing, and Continuous Learning.*
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+QA+Engineer;Manual+%26+Automation+Testing;Learning+Playwright+with+JavaScript;Exploring+API+%26+Database+Testing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Aspiring+QA+Engineer;Manual+%26+Automation+Testing;Learning+Playwright+with+JavaScript;Exploring+API+%26+Database+Testing)" alt="Typing SVG" />
+
+\</div>
+
+---
+
+## 🌷 About Me
+
+- 🎓 Higher National Diploma in Information Technology (HNDIT) – SLIATE, ATI Kegalle
+- 🔍 Interested in Software Quality Assurance and Software Testing
+- 🧪 Practicing Manual Testing, API Testing, UI Testing, and Automation Testing
+- 💻 Learning Playwright with JavaScript
+- 🚍 Developed a Smart Bus Tracking System as my final-year academic project
+- 📚 Always learning new technologies and improving my testing skills
+- 🎯 Seeking opportunities to grow as a QA Engineer
+
+---
+
+## 🛠️ Skills & Technologies
+
+### 🧪 Software Testing
+
+\<p> \<img src="[https://img.shields.io/badge/Manual_Testing-2E86C1?style=for-the-badge](https://img.shields.io/badge/Manual_Testing-2E86C1?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/API_Testing-6C3483?style=for-the-badge](https://img.shields.io/badge/API_Testing-6C3483?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/UI_Testing-117A65?style=for-the-badge](https://img.shields.io/badge/UI_Testing-117A65?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Automation_Testing-E67E22?style=for-the-badge](https://img.shields.io/badge/Automation_Testing-E67E22?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Playwright-2E8B57?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2E8B57?style=for-the-badge\&logo=playwright\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" /> \</p>
+
+### 💻 Programming & Web Technologies
+
+\<p> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" /> \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" /> \</p>
+
+### 🗄️ Database & Tools
+
+\<p>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge\&logo=jira\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🚌 Smart Bus Tracking System
+
+A web-based public transportation tracking and management system with real-time GPS tracking, ETA, and bus route management.
+
+🔗 [View Project Repository](https://github.com/ShashiniGamage/SmartBus_Tracking_System)
+
+### 🧪 Smart Bus Tracking System – QA Testing
+
+Testing documentation and QA activities for the Smart Bus Tracking System, including manual testing, API testing, UI testing, test cases, bug reports, and automation testing.
+
+🔗 [View QA Testing Repository](https://github.com/ShashiniGamage/smart_bus_tracking_system_testing)
+
+---
+
+## 📊 GitHub Statistical Data
+
+\<div align="center">
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=ShashiniGamage&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ShashiniGamage\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ShashiniGamage&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ShashiniGamage\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<img src="[https://streak-stats.demolab.com?user=ShashiniGamage&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ShashiniGamage\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🌐 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/shashini-gamage/](https://www.linkedin.com/in/shashini-gamage/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<a href="[https://github.com/ShashiniGamage](https://github.com/ShashiniGamage)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 🌸 Thank you for visiting my profile!
+
+*Learning • Testing • Improving • Growing*
+
+\<img src="[https://komarev.com/ghpvc/?username=ShashiniGamage&style=flat-square&color=blueviolet](https://komarev.com/ghpvc/?username=ShashiniGamage\&style=flat-square\&color=blueviolet)" alt="Profile Views" />
+
+\</div>
+
+
+
+
+
 <!-- connect with me
 <h3 align="left">Connect with me:</h3>
 <p align="left">
