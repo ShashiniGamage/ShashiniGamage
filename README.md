@@ -139,10 +139,8 @@ Here are some ideas to get you started:
 
 <h1 align="center">
   Hello World, I'm Shashini
-  <img src="https://media.giphy.com/media/hvRJCLFzcasr4ia7z/giphy.gif" width="35">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasr4ia7z/giphy.gif" width="35" alt="Waving Hand">
 </h1>
-
-
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Welcome+to+my+GitHub+page;HNDIT+Undergraduate;Aspiring+QA+Engineer;Web+Developer;Manual+%26+Automation+Testing;Always+Learning+New+Things" alt="Typing Animation">
